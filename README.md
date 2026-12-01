@@ -6,7 +6,7 @@ Site oficial e convite digital interativo de casamento de **Beatriz & João**, r
 
 ## 🌐 Acesso Online
 
-👉 **Site Oficial:** [https://matemag1co.github.io/casamento-bia-e-joao/](https://techjoaodias.github.io/casamento-bia-e-joao/)
+👉 **Site Oficial:** [https://techjoaodias.github.io/casamento-bia-e-joao/](https://techjoaodias.github.io/casamento-bia-e-joao/)
 
 ---
 
