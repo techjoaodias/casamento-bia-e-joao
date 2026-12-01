@@ -6,7 +6,7 @@ Site oficial e convite digital interativo de casamento de **Beatriz & João**, r
 
 ## 🌐 Acesso Online
 
-👉 **Site Oficial:** [https://matemag1co.github.io/casamento-bia-e-joao/](https://matemag1co.github.io/casamento-bia-e-joao/)
+👉 **Site Oficial:** [https://matemag1co.github.io/casamento-bia-e-joao/](https://techjoaodias.github.io/casamento-bia-e-joao/)
 
 ---
 
@@ -51,5 +51,6 @@ Site oficial e convite digital interativo de casamento de **Beatriz & João**, r
 
 - Repositório: `https://github.com/matemag1co/casamento-bia-e-joao.git`
 - Branch: `main`
-- Site no ar: [matemag1co.github.io/casamento-bia-e-joao](https://matemag1co.github.io/casamento-bia-e-joao/)
+- Site no ar: [techjoaodias.github.io/casamento-bia-e-joao](https://techjoaodias.github.io/casamento-bia-e-joao/)
 - Banco de dados: Supabase — script de configuração em `supabase-setup.sql` (pode ser executado mais de uma vez).
+  
